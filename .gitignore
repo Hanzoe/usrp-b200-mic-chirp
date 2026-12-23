@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.idea/
+.vscode/
+*.csv
+*.iq
+*.raw
+*.bin
+*.wav
+*.npy
+*.npz
+*.log
+captures/
+Thumbs.db
+.DS_Store
